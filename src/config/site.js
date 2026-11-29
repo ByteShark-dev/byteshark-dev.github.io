@@ -5,6 +5,8 @@ const aphidexProjectUrl = '/aphidex/';
 const aphidexCanonicalUrl = 'https://byteshark.app/aphidex/';
 const aphidexPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.aphidex&hl=es_419';
 const aphidexIosUrl = 'https://apps.apple.com/mx/app/aphidex/id6766727089';
+const mintyPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.mintygoals';
+const mintyIosUrl = 'https://apps.apple.com/mx/app/minty-goals/id6797151074';
 const transformandoMiSerUrl = 'https://transformandomiser.com';
 const gmAsesoresUrl = 'https://gmasesoresennegocios.com';
 const reciclandoGolesUrl = 'https://reciclando-goles.web.app';
@@ -771,13 +773,13 @@ const localizedContent = {
 // Portfolio entries are intentionally explicit about release status.
 const portfolioRefresh = {
   es: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Organiza movimientos, billeteras, presupuestos y metas; visualiza tu progreso como un jardín. Funciones básicas sin conexión.', tags:['Android / iOS','Offline-first','En preparación'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Organiza movimientos, billeteras, presupuestos y metas; visualiza tu progreso como un jardín. Funciones básicas sin conexión.', tags:['Android / iOS','Offline-first','Disponible'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Sistema de gestión de eventos', description:'Plataforma para inscripciones, control de ventas, boletos QR por correo, entrega de kits, roles y administración de contenidos. En preparación para la carrera; cobros aún no habilitados.', tags:['Inscripciones','Boletos QR','Gestión de ventas','En preparación'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'Diseñamos software que resuelve problemas reales.', description:'Sitios web, aplicaciones móviles y sistemas de gestión. Desde la primera idea hasta una experiencia lista para tus usuarios.',
     highlights:[{label:'Aphidex · Android',value:'3,400+ descargas'},{label:'Productos propios',value:'Aphidex y Minty Goals'},{label:'Sistemas',value:'OAK Road Digital · en preparación'}],
   },
   en: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Organize transactions, wallets, budgets and goals; visualize your progress as a garden. Basic features work offline.', tags:['Android / iOS','Offline-first','In preparation'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Organize transactions, wallets, budgets and goals; visualize your progress as a garden. Basic features work offline.', tags:['Android / iOS','Offline-first','Available'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Event management system', description:'Registration, sales tracking, QR tickets by email, kit collection, roles and content management. Preparing for the race; payments are not enabled yet.', tags:['Registration','QR tickets','Sales tracking','In preparation'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'We design software that solves real problems.', description:'Websites, mobile apps and management systems. From the first idea to a user-ready experience.',
     highlights:[{label:'Aphidex · Android',value:'3,400+ downloads'},{label:'Our products',value:'Aphidex and Minty Goals'},{label:'Systems',value:'OAK Road Digital · in preparation'}],
