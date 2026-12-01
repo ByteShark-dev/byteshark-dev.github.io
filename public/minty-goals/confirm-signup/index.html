@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; connect-src https://xkzfonbnwchgsdejkhkm.supabase.co; base-uri 'none'">
+<title>Minty Goals</title></head><body><main>
+<h1>Minty Goals</h1><p id="status" role="status"></p>
+<button id="confirm" type="button" hidden></button>
+<a id="open" hidden rel="noreferrer"></a>
+</main><script>
+const en = navigator.language.toLowerCase().startsWith("en");
+document.documentElement.lang = en ? "en" : "es";
+const status = document.querySelector("#status");
+const button = document.querySelector("#confirm");
+const open = document.querySelector("#open");
+const link = location.hash.slice(1);
+history.replaceState(null, "", location.pathname);
+const failed = en
+  ? "We couldn't verify this link. If you already confirmed your email, sign in from Minty. Otherwise, request a new link."
+  : "No pudimos verificar este enlace. Si ya confirmaste tu correo, inicia sesión desde Minty. Si no, solicita un enlace nuevo.";
+status.textContent = link ? (en ? "Confirm your email to continue." : "Confirma tu correo para continuar.") : failed;
+button.textContent = en ? "Confirm email" : "Confirmar correo";
+button.hidden = !link;
+button.onclick = async () => {
+  button.disabled = true;
+  try {
+    const result = await fetch("https://xkzfonbnwchgsdejkhkm.supabase.co/functions/v1/confirm-signup", {
+      method: "POST", headers: {"content-type":"application/json"},
+      body: JSON.stringify({link}),
+    });
+    if (!result.ok) throw new Error();
+    const {appLink} = await result.json();
+    const target = new URL(appLink);
+    if (target.protocol !== "com.byteshark.mintygoals:" || target.hostname !== "auth-callback") throw new Error();
+    status.textContent = en
+      ? "Email verified. You can sign in from Minty if the app did not open."
+      : "Correo verificado. Si Minty no se abre, puedes iniciar sesión desde la app.";
+    open.href = appLink;
+    open.textContent = en ? "Open Minty" : "Abrir Minty";
+    open.hidden = false;
+    location.href = appLink;
+  } catch {
+    status.textContent = failed;
+  }
+};
+</script></body></html>
