@@ -40,10 +40,14 @@ button.onclick = async () => {
     status.textContent = en
       ? "Email verified. You can sign in from Minty if the app did not open."
       : "Correo verificado. Si Minty no se abre, puedes iniciar sesión desde la app.";
-    open.href = appLink;
+    const launch = /Android/i.test(navigator.userAgent)
+      ? "intent://auth-callback" + target.search +
+          "#Intent;scheme=com.byteshark.mintygoals;package=com.byteshark.mintygoals;end"
+      : appLink;
+    open.href = launch;
     open.textContent = en ? "Open Minty" : "Abrir Minty";
     open.hidden = false;
-    location.href = appLink;
+    location.href = launch;
   } catch {
     status.textContent = failed;
   }
