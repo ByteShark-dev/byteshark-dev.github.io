@@ -1,0 +1,52 @@
+/* Complemento de páginas de cuenta y legales. Reutiliza Quicksand y los activos oficiales. */
+.minty-document, .minty-auth {
+  color-scheme: light dark;
+  --forest-950: #0c3522; --forest-900: #0c4a2d; --forest-800: #145c39;
+  --cream-50: #fdfbf7; --cream-100: #f9faf6; --cream-200: #e3e8e1;
+  --mint-500: #58bd82; --mint-100: #d9f3e4;
+  --ink: #17241c; --muted: #4e5c53; --border: #e3e8e1; --white: #fff;
+  --paper: #fff; --button-text: #fff;
+  background: var(--cream-50); color: var(--ink);
+}
+.minty-document .site-header { background: var(--cream-50); }
+.minty-document .legal-hero { margin-bottom: 32px; }
+.minty-document .legal-hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); }
+.minty-document .legal-document { background: var(--paper); }
+.minty-document .legal-document p, .minty-document .legal-document li { color: var(--ink); }
+.minty-document .legal-document h3 { margin-top: 1.7rem; font-size: 1.18rem; }
+.minty-document .legal-toc a { font-size: .95rem; }
+.minty-document .legal-toc { align-self: start; }
+.minty-document .legal-document section { scroll-margin-top: 135px; }
+.minty-document .legal-identity { margin-top: 20px; color: var(--muted); font-size: .94rem; overflow-wrap: anywhere; }
+.minty-document .site-footer { background: var(--cream-50); color: var(--ink); }
+.minty-document .legal-document .button, .minty-auth .button { background: var(--forest-900); color: var(--button-text); font: inherit; font-weight: 700; cursor: pointer; }
+.minty-document .legal-document .button:hover, .minty-auth .button:hover { color: var(--button-text); }
+.minty-auth { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.minty-auth .auth-shell { width: min(100%, 460px); text-align: center; }
+.minty-auth .auth-logo { width: min(210px, 75%); margin: 0 auto 30px; }
+.minty-auth .auth-card { background: var(--paper); border: 1px solid var(--border); border-radius: 24px; box-shadow: var(--shadow-soft); padding: clamp(24px, 6vw, 40px); }
+.minty-auth .auth-symbol { width: 72px; height: 72px; margin: 0 auto 20px; display: grid; place-items: center; border-radius: 50%; color: var(--forest-900); background: var(--mint-100); }
+.minty-auth .auth-card h1 { font-size: clamp(1.65rem, 5vw, 2.05rem); line-height: 1.25; }
+.minty-auth .auth-card p { color: var(--muted); font-size: 1rem; overflow-wrap: anywhere; }
+.minty-auth .auth-card .button { width: 100%; margin-top: 10px; }
+.minty-auth [hidden] { display: none !important; }
+.minty-auth .button:disabled { opacity: .65; cursor: wait; transform: none; }
+.minty-auth .auth-footer { margin-top: 24px; color: var(--muted); font-size: .85rem; }
+.minty-auth .auth-footer a { margin-inline: 8px; }
+@media (prefers-color-scheme: dark) {
+  .minty-document, .minty-auth {
+    --forest-950: #e7ece8; --forest-900: #73c99b; --forest-800: #a5d6b8;
+    --cream-50: #101713; --cream-100: #202c24; --cream-200: #46564a;
+    --mint-500: #73c99b; --mint-100: #244936; --ink: #e7ece8;
+    --muted: #b8c5bc; --border: #65736a; --white: #1b261f;
+    --paper: #1b261f; --button-text: #082016; --shadow-soft: none;
+  }
+  .minty-document .brand img, .minty-document .footer-brand img, .minty-auth .auth-logo { background: #fdfbf7; border-radius: 12px; padding: 8px; }
+  .minty-document .legal-document p, .minty-document .legal-document li { color: var(--ink); }
+  .minty-document .footer-links a { color: var(--ink); }
+}
+@media (max-width: 640px) {
+  .minty-auth { padding: 16px; }
+  .minty-document .legal-main { padding-top: 36px; padding-bottom: 56px; }
+  .minty-document .legal-document { padding: 22px 18px; }
+}
