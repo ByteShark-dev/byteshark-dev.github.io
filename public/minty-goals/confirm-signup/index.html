@@ -12,7 +12,13 @@ document.documentElement.lang = en ? "en" : "es";
 const status = document.querySelector("#status");
 const button = document.querySelector("#confirm");
 const open = document.querySelector("#open");
-const link = location.hash.slice(1);
+const fragment = location.hash.slice(1);
+let link = "";
+try {
+  link = fragment.startsWith("https://") ? fragment : decodeURIComponent(fragment);
+} catch {
+  // An invalid URL encoding cannot represent a confirmation link.
+}
 history.replaceState(null, "", location.pathname);
 const failed = en
   ? "We couldn't verify this link. If you already confirmed your email, sign in from Minty. Otherwise, request a new link."
