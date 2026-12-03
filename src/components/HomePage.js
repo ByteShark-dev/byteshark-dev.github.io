@@ -12,7 +12,7 @@ function renderHero(content) {
           <h1>${es?'Construimos<br>lo que sigue.':'We build<br>what’s next.'}</h1>
           <p class="digital-lead">${hero.description}</p>
           <div class="digital-actions">
-            <a class="cta-primary" href="#products">${es?'Ver proyectos':'Explore projects'} <span aria-hidden="true">↗</span></a>
+            <a class="cta-primary" href="#products">${es?'Ver aplicaciones':'Explore apps'} <span aria-hidden="true">↗</span></a>
             <a class="cta-secondary" href="#contact">${es?'Hablemos':'Let’s talk'}</a>
           </div>
           <p class="digital-footnote">${es?'DISEÑO / INGENIERÍA / PRODUCTO':'DESIGN / ENGINEERING / PRODUCT'}</p>
@@ -20,9 +20,9 @@ function renderHero(content) {
         ${renderDigitalMatter(content)}
       </div>
       <div class="section-shell digital-impact" aria-label="${es?'Resultados':'Impact'}">
-        <div><strong>3,400+</strong><span>${es?'Descargas Android · Aphidex':'Android downloads · Aphidex'}</span></div>
-        <div><strong>02</strong><span>${es?'Productos propios':'Independent products'}</span></div>
-        <div><strong>ES / EN</strong><span>${es?'Experiencias digitales':'Digital experiences'}</span></div>
+        <div><strong>${String(content.collections.ownSoftware.length).padStart(2,'0')}</strong><span>${es?'Aplicaciones propias':'Our own apps'}</span></div>
+        <div><strong>Android / iOS</strong><span>${es?'Dónde descargar':'Where to download'}</span></div>
+        <div><strong>ES / EN</strong><span>${es?'Idiomas del sitio':'Website languages'}</span></div>
       </div>
     </section>
   `;
@@ -145,6 +145,9 @@ function renderProof(content) {
               <div class="product-actions brand-actions">${links(item.ctaLinks)}</div>
             </article>
           `).join('')}
+        </div>
+        <div class="portfolio-section-actions">
+          <a class="cta-secondary" href="${content.links.playStoreDeveloper}" target="_blank" rel="noreferrer">${es?'Ver ByteShark en Google Play':'Find ByteShark on Google Play'}</a>
         </div>
       </div>
     </section>

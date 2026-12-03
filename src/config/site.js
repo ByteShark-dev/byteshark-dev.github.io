@@ -3,7 +3,7 @@ export const supportedLocales = ['es', 'en'];
 
 const aphidexProjectUrl = '/aphidex/';
 const aphidexCanonicalUrl = 'https://byteshark.app/aphidex/';
-const aphidexPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.aphidex&hl=es_419';
+const aphidexPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.aphidex';
 const aphidexIosUrl = 'https://apps.apple.com/mx/app/aphidex/id6766727089';
 const mintyPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.mintygoals';
 const mintyIosUrl = 'https://apps.apple.com/mx/app/minty-goals/id6797151074';
@@ -157,14 +157,14 @@ const localizedContent = {
         {
           slug: 'aphidex',
           name: 'Aphidex',
-          category: 'App destacada',
-          description: 'Guía móvil de Grounded y Grounded 2: mapas, criaturas, equipo y recomendaciones de combate.',
-          tags: ['3,400+ Android', 'iOS', 'ES / EN / RU'],
+          category: 'Guía no oficial de videojuegos',
+          description: 'Consulta criaturas y debilidades de Grounded y Grounded 2. En Grounded 2, explora el mapa interactivo y compara equipo.',
+          tags: ['Android / iOS', 'Español / Inglés / Ruso'],
           image: '/assets/images/Aphidex_logo.webp',
           imageAlt: 'Logo de Aphidex.',
           ctaLinks: [
             {
-              label: 'Ver proyecto',
+              label: 'Conocer Aphidex',
               href: aphidexProjectUrl,
             },
             {
@@ -183,9 +183,9 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Sitios web, apps y sistemas digitales',
+        title: 'ByteShark | Desarrollo web, apps y sistemas a medida',
         description:
-          'ByteShark crea sitios web, apps y sistemas digitales para negocios que quieren verse profesionales, vender mas y operar mejor.',
+          'Estudio independiente de desarrollo web y software a medida. Conoce nuestras apps para Android e iOS: Aphidex y Minty Goals.',
       },
       hero: {
         eyebrow: 'ESTUDIO DIGITAL PARA NEGOCIOS EN CRECIMIENTO',
@@ -531,14 +531,14 @@ const localizedContent = {
         {
           slug: 'aphidex',
           name: 'Aphidex',
-          category: 'Featured app',
-          description: 'Mobile guide for Grounded and Grounded 2: maps, creatures, gear and combat recommendations.',
-          tags: ['3,400+ Android', 'iOS', 'ES / EN / RU'],
+          category: 'Unofficial gaming companion',
+          description: 'Look up creatures and weaknesses in Grounded and Grounded 2. Explore the interactive map and compare gear for Grounded 2.',
+          tags: ['Android / iOS', 'English / Spanish / Russian'],
           image: '/assets/images/Aphidex_logo.webp',
           imageAlt: 'Aphidex logo.',
           ctaLinks: [
             {
-              label: 'View project',
+              label: 'Explore Aphidex',
               href: aphidexProjectUrl,
             },
             {
@@ -557,9 +557,9 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Websites, Apps & Digital Systems',
+        title: 'ByteShark | Web Development, Apps & Custom Software',
         description:
-          'ByteShark creates websites, apps and digital systems for businesses that want to look professional, sell more and operate better.',
+          'Independent web development and custom software studio. Explore our Android and iOS apps, Aphidex and Minty Goals.',
       },
       hero: {
         eyebrow: 'DIGITAL STUDIO FOR GROWING BUSINESSES',
@@ -773,16 +773,16 @@ const localizedContent = {
 // Portfolio entries are intentionally explicit about release status.
 const portfolioRefresh = {
   es: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Organiza movimientos, billeteras, presupuestos y metas; visualiza tu progreso como un jardín. Funciones básicas sin conexión.', tags:['Android / iOS','Offline-first','Disponible'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Registra gastos, controla presupuestos y sigue tus metas de ahorro. Usa las funciones básicas sin conexión y sin vincular cuentas bancarias.', tags:['Android / iOS','Español / Inglés'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Sistema de gestión de eventos', description:'Plataforma para inscripciones, control de ventas, boletos QR por correo, entrega de kits, roles y administración de contenidos. En preparación para la carrera; cobros aún no habilitados.', tags:['Inscripciones','Boletos QR','Gestión de ventas','En preparación'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'Diseñamos software que resuelve problemas reales.', description:'Sitios web, aplicaciones móviles y sistemas de gestión. Desde la primera idea hasta una experiencia lista para tus usuarios.',
-    highlights:[{label:'Aphidex · Android',value:'3,400+ descargas'},{label:'Productos propios',value:'Aphidex y Minty Goals'},{label:'Sistemas',value:'OAK Road Digital · en preparación'}],
+    highlights:[{label:'Productos propios',value:'Aphidex y Minty Goals'},{label:'Sistemas',value:'OAK Road Digital · en preparación'}],
   },
   en: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Organize transactions, wallets, budgets and goals; visualize your progress as a garden. Basic features work offline.', tags:['Android / iOS','Offline-first','Available'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Track expenses, manage budgets and follow your savings goals. Use the core features offline without linking bank accounts.', tags:['Android / iOS','English / Spanish'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Event management system', description:'Registration, sales tracking, QR tickets by email, kit collection, roles and content management. Preparing for the race; payments are not enabled yet.', tags:['Registration','QR tickets','Sales tracking','In preparation'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'We design software that solves real problems.', description:'Websites, mobile apps and management systems. From the first idea to a user-ready experience.',
-    highlights:[{label:'Aphidex · Android',value:'3,400+ downloads'},{label:'Our products',value:'Aphidex and Minty Goals'},{label:'Systems',value:'OAK Road Digital · in preparation'}],
+    highlights:[{label:'Our products',value:'Aphidex and Minty Goals'},{label:'Systems',value:'OAK Road Digital · in preparation'}],
   },
 };
 for (const locale of ['es','en']) {
@@ -825,7 +825,10 @@ for (const locale of supportedLocales) {
     { name:'Business Manager', category:locale==='es'?'Gestión empresarial':'Business management', href:'https://byteshark.app/demos/business-manager/', accent:projectPalettes['business-manager'] },
     { name:'Booking Manager', category:locale==='es'?'Reservas y agenda':'Bookings and scheduling', href:'https://byteshark.app/demos/booking-manager/', accent:projectPalettes['booking-manager'] },
   );
-  copy.home.proof.ownSoftware.title = locale==='es'?'Aplicaciones propias':'Our applications';
+  copy.home.proof.ownSoftware.title = locale === 'es' ? 'Aplicaciones de ByteShark' : 'Apps by ByteShark';
+  copy.home.proof.ownSoftware.description = locale === 'es'
+    ? 'Descarga Aphidex y Minty Goals para Android o iOS.'
+    : 'Download Aphidex and Minty Goals for Android or iOS.';
   copy.home.proof.realCases.title = locale==='es'?'Proyectos reales':'Real projects';
   copy.home.proof.realCases.description = locale==='es'?'Soluciones desarrolladas para organizaciones y clientes: sitios publicados y sistemas en preparación.':'Solutions built for organizations and clients: published websites and systems in preparation.';
   copy.home.proof.demosSummary.title = locale==='es'?'Explora nuestras demos':'Explore our demos';
@@ -926,6 +929,17 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
   const content = getPageContent(pageKey, activeLocale);
   const { brand, seo } = content;
 
+  const productList = pageKey === 'home' ? {
+    '@type': 'ItemList',
+    name: content.page.proof.ownSoftware.title,
+    itemListElement: content.collections.ownSoftware.map((product, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: product.name,
+      url: new URL(product.ctaLinks[0].href, seo.siteUrl).toString(),
+    })),
+  } : null;
+
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -950,6 +964,7 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
         url: seo.pageUrl,
         description: seo.description,
         inLanguage: activeLocale,
+        ...(productList ? { mainEntity: productList } : {}),
         isPartOf: {
           '@type': 'WebSite',
           name: brand.name,
