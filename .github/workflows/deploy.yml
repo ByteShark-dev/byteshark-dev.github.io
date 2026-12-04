@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: ByteShark-dev/aphidex-web
-          ref: d6210cd1678b8af57d18e9631c5f65f7c6bf0e67
+          ref: 28e16976865c87c531ab5ffd78fced9b7d1c23c9
           path: aphidex-source
           persist-credentials: false
 
