@@ -24,11 +24,13 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://mintygoals.byteshark.app/#application",
     "name": "Minty Goals",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Android, iOS",
     "description": "App de finanzas personales para registrar ingresos y gastos, organizar presupuestos y seguir metas de ahorro. Las funciones esenciales no requieren conexión ni vincular cuentas bancarias.",
-    "author": {"@type": "Organization", "name": "ByteShark"},
+    "author": {"@id": "https://byteshark.app/#organization", "@type": "Organization", "name": "ByteShark", "url": "https://byteshark.app/"},
+    "publisher": {"@id": "https://byteshark.app/#organization"},
     "installUrl": ["https://play.google.com/store/apps/details?id=com.byteshark.mintygoals", "https://apps.apple.com/mx/app/minty-goals/id6797151074"],
     "url": "https://mintygoals.byteshark.app/"
   }
@@ -43,6 +45,7 @@
       </a>
       <nav class="main-nav" aria-label="Navegación principal">
         <a href="#funciones">Funciones</a>
+        <a href="calculadora-ahorro/">Calculadora</a>
         <a href="#preguntas">Preguntas frecuentes</a>
         <a href="privacy/">Privacidad</a>
         <a href="support/">Soporte</a>
@@ -101,6 +104,7 @@
               <li>Pagos y movimientos recurrentes</li>
               <li>Estadísticas separadas por moneda</li>
             </ul>
+            <p><a href="calculadora-ahorro/">Calcula cuánto ahorrar al mes para alcanzar tu meta.</a></p>
           </div>
         </div>
       </div>
