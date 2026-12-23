@@ -1,4 +1,5 @@
 import { resolve } from 'node:path';
+import { renderPricingPage, renderReferralsPage } from './src/components/CommercialPages.js';
 
 import { defineConfig } from 'vite';
 
@@ -15,6 +16,8 @@ import { renderHomePage } from './src/components/HomePage.js';
 function getPageKeyFromFilename(filename = '') {
   const normalizedFilename = filename.replaceAll('\\', '/');
 
+  if (normalizedFilename.endsWith('precios/index.html')) return 'pricing';
+  if (normalizedFilename.endsWith('referidos/index.html')) return 'referrals';
   if (normalizedFilename.endsWith('casos-reales/index.html')) {
     return 'cases';
   }
@@ -51,6 +54,8 @@ function renderStaticPage(pageKey) {
   const locale = getStaticLocale(pageKey);
   const content = getPageContent(pageKey, locale);
 
+  if (pageKey === 'pricing') return renderPricingPage(content);
+  if (pageKey === 'referrals') return renderReferralsPage(content);
   return pageKey === 'cases' ? renderCasesPage(content) : renderHomePage(content);
 }
 
@@ -61,6 +66,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         cases: resolve(__dirname, 'casos-reales/index.html'),
+        pricing: resolve(__dirname, 'precios/index.html'),
+        referrals: resolve(__dirname, 'referidos/index.html'),
         aphidexFile: resolve(__dirname, 'aphidex.html'),
       },
     },

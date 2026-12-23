@@ -1,3 +1,4 @@
+import { renderCommercialTeasers } from './CommercialPages.js';
 import { renderDigitalMatter } from './DigitalMatterView.js';
 import { renderFooter, renderNavbar, renderWhatsAppShortcut } from './SiteChrome.js';
 
@@ -290,6 +291,7 @@ export function renderHomePage(content) {
       ${renderHero(content)}
       ${renderProof(content)}
       ${renderServices(content)}
+      ${renderCommercialTeasers(content)}
       ${renderProblems(content.page)}
       ${renderContact(content)}
     </main>

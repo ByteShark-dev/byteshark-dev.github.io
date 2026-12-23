@@ -25,6 +25,8 @@ const localizedContent = {
       { label: 'Servicios', section: 'services' },
       { label: 'Demos', section: 'demos' },
       { label: 'Casos reales', section: 'proof' },
+      { label: 'Precios', href: '/precios/' },
+      { label: 'Referidos', href: '/referidos/' },
       { label: 'Contacto', section: 'contact' },
     ],
     footer: {
@@ -399,6 +401,8 @@ const localizedContent = {
       { label: 'Services', section: 'services' },
       { label: 'Demos', section: 'demos' },
       { label: 'Proof of Work', section: 'proof' },
+      { label: 'Pricing', href: '/precios/' },
+      { label: 'Referrals', href: '/referidos/' },
       { label: 'Contact', section: 'contact' },
     ],
     footer: {
@@ -834,6 +838,11 @@ for (const locale of supportedLocales) {
   copy.home.proof.demosSummary.title = locale==='es'?'Explora nuestras demos':'Explore our demos';
 }
 
+// Dedicated commercial pages share the existing localized navigation and SEO system.
+localizedContent.es.pricing = {seo:{title:'Precios y servicios | ByteShark',description:'Paquetes web, SEO, Google Maps, auditorías y software. Precios en MXN con impuestos incluidos.'}};
+localizedContent.en.pricing = {seo:{title:'Pricing and services | ByteShark',description:'Website packages, SEO, Google Maps, audits and software. Prices in MXN including taxes.'}};
+localizedContent.es.referrals = {seo:{title:'Programa de referidos | ByteShark',description:'Recomienda ByteShark o avísanos si llegaste por recomendación y consulta los beneficios.'}};
+localizedContent.en.referrals = {seo:{title:'Referral program | ByteShark',description:'Recommend ByteShark or tell us who referred you and explore the benefits.'}};
 export const siteConfig = {
   defaultLocale,
   supportedLocales,
@@ -856,6 +865,8 @@ export const siteConfig = {
         twitterCard: 'summary_large_image',
         ogType: 'website',
       },
+      pricing: {path:'/precios/',ogImagePath:'/assets/social/og-image.png',twitterCard:'summary_large_image',ogType:'website'},
+      referrals: {path:'/referidos/',ogImagePath:'/assets/social/og-image.png',twitterCard:'summary_large_image',ogType:'website'},
       cases: {
         path: '/casos-reales/',
         ogImagePath: '/assets/social/og-image.png',

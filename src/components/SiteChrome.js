@@ -1,4 +1,5 @@
 function resolveNavigationHref(item, currentPage) {
+  if (item.href) return item.href;
   if (currentPage === 'home') {
     return `#${item.section}`;
   }
@@ -149,6 +150,8 @@ export function renderFooter(content, currentPage) {
           ${content.footer.copyright} ${content.footer.tagline}
         </p>
         <div class="grid grid-cols-2 gap-x-6 gap-y-3 font-label text-sm uppercase tracking-[0.18em] sm:flex sm:flex-wrap">
+          <a class="text-on-surface/58 transition hover:text-primary-container" href="/precios/">${content.locale==='es'?'Precios':'Pricing'}</a>
+          <a class="text-on-surface/58 transition hover:text-primary-container" href="/referidos/">${content.locale==='es'?'Referidos':'Referrals'}</a>
           <a class="text-on-surface/58 transition hover:text-primary-container" href="/trust/">Trust Center</a>
           <a class="text-on-surface/58 transition hover:text-primary-container" href="${content.links.github}" target="_blank" rel="noreferrer">
             ${content.footer.links.github}
