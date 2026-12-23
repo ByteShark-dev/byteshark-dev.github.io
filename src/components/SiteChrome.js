@@ -74,8 +74,7 @@ export function renderNavbar(content, currentPage) {
         >
           <img
             src="${content.brand.logoIcon}"
-            alt=""
-            aria-hidden="true"
+            alt="${content.brand.name}"
             class="h-10 w-10 rounded-full object-contain"
             width="40"
             height="40"
@@ -134,11 +133,10 @@ export function renderFooter(content, currentPage) {
   return `
     <footer class="border-t border-outline-variant/20 bg-surface-container-lowest/80 pb-28 pt-12 sm:py-12">
       <div class="section-shell flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-        <a class="flex items-center gap-3 font-headline text-lg font-bold text-on-surface" href="${homeHref}">
+        <a class="flex items-center gap-3 font-headline text-lg font-bold text-on-surface" href="${homeHref}" aria-label="${content.ui.homeAria}">
           <img
             src="${content.brand.logoIcon}"
-            alt=""
-            aria-hidden="true"
+            alt="${content.brand.name}"
             class="h-9 w-9 rounded-full object-contain"
             width="36"
             height="36"
