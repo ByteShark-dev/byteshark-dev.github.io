@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mintygoals.byteshark.app/sitemap.xml
