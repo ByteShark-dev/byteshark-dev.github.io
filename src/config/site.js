@@ -1,8 +1,8 @@
 export const defaultLocale = 'es';
 export const supportedLocales = ['es', 'en'];
 
-const aphidexProjectUrl = '/aphidex/';
-const aphidexCanonicalUrl = 'https://byteshark.app/aphidex/';
+const aphidexProjectUrl = 'https://aphidex.byteshark.app/';
+const aphidexCanonicalUrl = 'https://aphidex.byteshark.app/';
 const aphidexPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.aphidex';
 const aphidexIosUrl = 'https://apps.apple.com/mx/app/aphidex/id6766727089';
 const mintyPlayUrl = 'https://play.google.com/store/apps/details?id=com.byteshark.mintygoals';
@@ -185,15 +185,15 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Desarrollo web, apps, ciberseguridad y SEO',
+        title: 'ByteShark | Desarrollo web y ciberseguridad en Celaya',
         description:
-          'Estudio de soluciones digitales: desarrollo web, apps, sistemas, ciberseguridad, auditorías de huella digital y SEO local.',
+          'Soluciones digitales desde Celaya, Guanajuato: desarrollo web, apps, sistemas a medida, ciberseguridad, auditorías de huella digital y SEO local. Consulta precios.',
       },
       hero: {
         eyebrow: 'ESTUDIO DIGITAL PARA NEGOCIOS EN CRECIMIENTO',
         title: 'Sitios web, apps y sistemas que hacen que tu negocio se vea serio.',
         description:
-          'ByteShark crea sitios web, apps y sistemas digitales para negocios que quieren verse profesionales, vender mas y operar mejor.',
+          'Desde Celaya, Guanajuato, desarrollamos sitios web, apps y sistemas a medida. Ayudamos a los negocios a mejorar su seguridad, presencia digital y operación.',
         primaryCta: 'Solicitar cotizacion',
         secondaryCta: 'Ver casos reales',
         bullets: [
@@ -274,7 +274,7 @@ const localizedContent = {
               'Entrega enfocada en velocidad',
             ],
             cta: 'Ver plan web',
-            href: '/precios/#planes',
+            href: '/servicios/diseno-web/',
           },
           {
             icon: 'language',
@@ -286,7 +286,7 @@ const localizedContent = {
               'Mejor soporte para ventas y confianza',
             ],
             cta: 'Comparar paquetes',
-            href: '/precios/#planes',
+            href: '/servicios/diseno-web/',
           },
           {
             icon: 'developer_board',
@@ -297,7 +297,8 @@ const localizedContent = {
               'Informacion centralizada',
               'Flujos adaptados a tu operacion',
             ],
-            cta: 'Cotizar sistema',
+            cta: 'Conocer sistemas a medida',
+            href: '/servicios/desarrollo-de-software/',
           },
           {
             icon: 'smartphone',
@@ -308,7 +309,8 @@ const localizedContent = {
               'Arquitectura lista para crecer',
               'Publicacion y mantenimiento',
             ],
-            cta: 'Cotizar app',
+            cta: 'Conocer desarrollo de apps',
+            href: '/servicios/desarrollo-de-software/',
           },
           {
             icon: 'security',
@@ -320,7 +322,7 @@ const localizedContent = {
               'Informe de hallazgos y recomendaciones',
             ],
             cta: 'Consultar ciberseguridad',
-            href: '/precios/#security',
+            href: '/servicios/ciberseguridad/',
           },
           {
             icon: 'fact_check',
@@ -332,7 +334,7 @@ const localizedContent = {
               'Diagnóstico y plan de mejora',
             ],
             cta: 'Consultar auditorías',
-            href: '/precios/#audit',
+            href: '/servicios/auditoria-digital/',
           },
           {
             icon: 'travel_explore',
@@ -344,7 +346,7 @@ const localizedContent = {
               'Estrategia de visibilidad local',
             ],
             cta: 'Consultar SEO',
-            href: '/precios/#seo',
+            href: '/servicios/seo-local/',
           },
         ],
       },
@@ -599,15 +601,15 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Web Development, Apps, Cybersecurity & SEO',
+        title: 'ByteShark | Web development and cybersecurity in Celaya',
         description:
-          'Digital solutions studio: websites, apps, custom systems, cybersecurity, digital footprint audits and local SEO.',
+          'Digital studio based in Celaya, Guanajuato, Mexico: websites, apps, custom systems, cybersecurity, digital footprint audits and local SEO.',
       },
       hero: {
         eyebrow: 'DIGITAL STUDIO FOR GROWING BUSINESSES',
         title: 'Websites, apps and systems that make your business look serious.',
         description:
-          'ByteShark creates websites, apps and digital systems for businesses that want to look professional, sell more and operate better.',
+          'From Celaya, Guanajuato, Mexico, we build websites, apps and custom systems and help businesses improve security, digital presence and operations.',
         primaryCta: 'Request a quote',
         secondaryCta: 'View real projects',
         bullets: [
@@ -688,7 +690,7 @@ const localizedContent = {
               'Delivery optimized for speed',
             ],
             cta: 'View website plan',
-            href: '/precios/#planes',
+            href: '/servicios/diseno-web/',
           },
           {
             icon: 'language',
@@ -700,7 +702,7 @@ const localizedContent = {
               'Better support for sales and trust',
             ],
             cta: 'Compare website plans',
-            href: '/precios/#planes',
+            href: '/servicios/diseno-web/',
           },
           {
             icon: 'developer_board',
@@ -711,7 +713,8 @@ const localizedContent = {
               'Centralized information',
               'Flows adapted to your business',
             ],
-            cta: 'Quote a system',
+            cta: 'Explore custom systems',
+            href: '/servicios/desarrollo-de-software/',
           },
           {
             icon: 'smartphone',
@@ -722,7 +725,8 @@ const localizedContent = {
               'Architecture ready to scale',
               'Publishing and maintenance',
             ],
-            cta: 'Quote an app',
+            cta: 'Explore app development',
+            href: '/servicios/desarrollo-de-software/',
           },
           {
             icon: 'security',
@@ -734,7 +738,7 @@ const localizedContent = {
               'Findings report and recommendations',
             ],
             cta: 'Explore cybersecurity',
-            href: '/precios/#security',
+            href: '/servicios/ciberseguridad/',
           },
           {
             icon: 'fact_check',
@@ -746,7 +750,7 @@ const localizedContent = {
               'Assessment and improvement plan',
             ],
             cta: 'Explore digital audits',
-            href: '/precios/#audit',
+            href: '/servicios/auditoria-digital/',
           },
           {
             icon: 'travel_explore',
@@ -758,7 +762,7 @@ const localizedContent = {
               'Local visibility strategy',
             ],
             cta: 'Explore SEO',
-            href: '/precios/#seo',
+            href: '/servicios/seo-local/',
           },
         ],
       },
@@ -853,13 +857,13 @@ const localizedContent = {
 // Portfolio entries are intentionally explicit about release status.
 const portfolioRefresh = {
   es: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Registra gastos, controla presupuestos y sigue tus metas de ahorro. Usa las funciones básicas sin conexión y sin vincular cuentas bancarias.', tags:['Android / iOS','Español / Inglés'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Registra gastos, controla presupuestos y sigue tus metas de ahorro. Usa las funciones básicas sin conexión y sin vincular cuentas bancarias.', tags:['Android / iOS','Español / Inglés'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'https://mintygoals.byteshark.app/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Sistema de gestión de eventos', description:'Plataforma para inscripciones, control de ventas, boletos QR por correo, entrega de kits, roles y administración de contenidos. En preparación para la carrera; cobros aún no habilitados.', tags:['Inscripciones','Boletos QR','Gestión de ventas','En preparación'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'Soluciones digitales para crecer con confianza.', description:'Desarrollamos sitios web, aplicaciones y sistemas. También ayudamos a proteger tu negocio, auditar su presencia digital y mejorar su visibilidad en Google.',
     highlights:[{label:'Productos propios',value:'Aphidex y Minty Goals'},{label:'Sistemas',value:'OAK Road Digital · en preparación'}],
   },
   en: {
-    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Track expenses, manage budgets and follow your savings goals. Use the core features offline without linking bank accounts.', tags:['Android / iOS','English / Spanish'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
+    minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Track expenses, manage budgets and follow your savings goals. Use the core features offline without linking bank accounts.', tags:['Android / iOS','English / Spanish'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'https://mintygoals.byteshark.app/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Event management system', description:'Registration, sales tracking, QR tickets by email, kit collection, roles and content management. Preparing for the race; payments are not enabled yet.', tags:['Registration','QR tickets','Sales tracking','In preparation'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
     title:'Digital solutions to grow with confidence.', description:'We build websites, apps and systems. We also help protect your business, audit its digital presence and improve its visibility on Google.',
     highlights:[{label:'Our products',value:'Aphidex and Minty Goals'},{label:'Systems',value:'OAK Road Digital · in preparation'}],
@@ -954,6 +958,7 @@ export const siteConfig = {
   links: {
     github: 'https://github.com/byteshark-dev',
     linkedin: 'https://www.linkedin.com/in/angel-arenas-pati%C3%B1o-534372402/',
+    instagram: 'https://www.instagram.com/byteshark.app/',
     email: 'mailto:contacto@byteshark.app',
     emailAddress: 'contacto@byteshark.app',
     playStoreDeveloper: 'https://play.google.com/store/apps/dev?id=7017575535426186313',
@@ -969,14 +974,15 @@ export const siteConfig = {
     demosCatalog: '/demos/',
     whatsappPhone: '524614220738',
     whatsappTemplates: {
-      es: 'Hola Angel, vi tu pagina y me gustaria platicar sobre mi proyecto.',
-      en: 'Hello Angel, I saw your website and would like to talk about my project.',
+      es: 'Hola ByteShark, vi su página y me gustaría cotizar mi proyecto.',
+      en: 'Hello ByteShark, I saw your website and would like to request a quote.',
     },
     whatsappQuotePlaceholder:
       'https://api.whatsapp.com/send?phone=000000000000&text=Hello%20ByteShark%2C%20I%20want%20to%20request%20a%20quote%20for%20my%20project.',
   },
   socialLinks: [
     'https://github.com/byteshark-dev',
+    'https://www.instagram.com/byteshark.app/',
     'https://www.linkedin.com/in/angel-arenas-pati%C3%B1o-534372402/',
     'https://play.google.com/store/apps/dev?id=7017575535426186313',
   ],
@@ -1032,7 +1038,12 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
     '@graph': [
       {
         '@type': 'Organization',
+        '@id': seo.siteUrl + '#organization',
         name: brand.name,
+        email: siteConfig.links.emailAddress,
+        telephone: '+52 461 422 0738',
+        areaServed: {'@type':'City',name:'Celaya',containedInPlace:{'@type':'AdministrativeArea',name:'Guanajuato, México'}},
+        contactPoint: {'@type':'ContactPoint',contactType:'customer service',email:siteConfig.links.emailAddress,telephone:'+52 461 422 0738',availableLanguage:['es','en']},
         url: seo.siteUrl,
         logo: new URL(brand.logoIcon, seo.siteUrl).toString(),
         slogan: brand.slogan,
@@ -1040,6 +1051,8 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
       },
       {
         '@type': 'WebSite',
+        '@id': seo.siteUrl + '#website',
+        publisher: {'@id':seo.siteUrl + '#organization'},
         name: brand.name,
         url: seo.siteUrl,
         inLanguage: activeLocale,
@@ -1054,6 +1067,7 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
         ...(productList ? { mainEntity: productList } : {}),
         isPartOf: {
           '@type': 'WebSite',
+          '@id': seo.siteUrl + '#website',
           name: brand.name,
           url: seo.siteUrl,
         },

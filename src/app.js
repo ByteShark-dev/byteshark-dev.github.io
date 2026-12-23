@@ -147,12 +147,17 @@ export function mountPage({ pageKey, render, onMount }) {
   let currentLocale = getInitialLocale();
   let cleanupMatter = () => {};
 
+  let firstMount = true;
   const mount = (nextLocale = currentLocale) => {
     currentLocale = nextLocale;
     const content = getPageContent(pageKey, currentLocale);
 
     cleanupMatter();
-    app.innerHTML = render(content);
+    // Reutiliza el HTML de producción cuando coincide el idioma.
+    if (!firstMount || !app.firstElementChild || document.documentElement.lang !== nextLocale) {
+      app.innerHTML = render(content);
+    }
+    firstMount = false;
     cleanupMatter = initDigitalMatter(app.querySelector('[data-digital-matter]'));
     syncSeo(pageKey, content);
     initNavbarScroll();

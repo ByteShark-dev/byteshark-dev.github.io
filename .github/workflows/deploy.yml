@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: ByteShark-dev/aphidex-web
-          ref: 28e16976865c87c531ab5ffd78fced9b7d1c23c9
+          ref: 111caa307069d322ceef4273908c26083fef3f10
           path: aphidex-source
           persist-credentials: false
 
@@ -59,7 +59,7 @@ jobs:
           cp -a aphidex-source/dist/. dist/aphidex/
           test -f dist/aphidex/index.html
           test -f dist/aphidex/privacy/index.html
-          grep -q 'https://byteshark.app/aphidex/' dist/aphidex/index.html
+          grep -q 'https://aphidex.byteshark.app/' dist/aphidex/index.html
           if [ -f dist/aphidex/app-ads.txt ] && [ ! -f dist/app-ads.txt ]; then cp dist/aphidex/app-ads.txt dist/app-ads.txt; fi
 
       - name: Upload Pages artifact

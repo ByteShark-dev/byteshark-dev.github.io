@@ -85,6 +85,7 @@ for plan in data['plans']:
     for feat in plan['features']:
         yy=para(M+14,yy,'• '+feat[0],WIDTH-30,size=9.1,leading=12,color=INK)
     y-=h+9
+y=note(y-6,'Los sitios incluyen un crédito discreto de desarrollo en el pie de página. Retiro opcional: $500 MXN, pago único por sitio, impuestos incluidos. Se acuerda antes de contratar; se respetan acuerdos previos.')
 y=section(y-8,'Infraestructura y administración')
 y=note(y,'Administración estática opcional: $1,090/año; dominio estándar gestionado desde $590/año. Puedes mantener tus propias cuentas. Dominio, correo, infraestructura de pago y licencias de terceros se confirman antes de contratar.')
 y=section(y,'Ejemplos de trabajo')

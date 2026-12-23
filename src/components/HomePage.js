@@ -9,8 +9,8 @@ function renderHero(content) {
     <section id="home" class="digital-hero">
       <div class="section-shell digital-hero-grid">
         <div class="digital-copy">
-          <p class="digital-kicker"><span></span>${es?'ESTUDIO DE SOLUCIONES DIGITALES':'DIGITAL SOLUTIONS STUDIO'}</p>
-          <h1>${es?'Construimos<br>lo que sigue.':'We build<br>what’s next.'}</h1>
+          <p class="digital-kicker"><span></span>${es?'CONSTRUIMOS LO QUE SIGUE':'WE BUILD WHAT’S NEXT'}</p>
+          <h1>${es?'Desarrollo web y<br>ciberseguridad en Celaya':'Web development and<br>cybersecurity in Celaya'}</h1>
           <p class="digital-lead">${hero.description}</p>
           <div class="digital-actions">
             <a class="cta-primary" href="#services">${es?'Explorar servicios':'Explore services'} <span aria-hidden="true">↗</span></a>
