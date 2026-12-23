@@ -137,7 +137,7 @@ function initMobileMenu() {
   });
 }
 
-export function mountPage({ pageKey, render }) {
+export function mountPage({ pageKey, render, onMount }) {
   const app = document.querySelector('#app');
 
   if (!app) {
@@ -158,6 +158,7 @@ export function mountPage({ pageKey, render }) {
     initNavbarScroll();
     initLocaleToggle(mount);
     initMobileMenu();
+    onMount?.(content, app);
   };
 
   mount();
