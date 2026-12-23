@@ -42,8 +42,13 @@ test('home showcases all seven services and links to matching catalog groups',()
     assert.ok(html.includes(l==='es'?'Ciberseguridad':'Cybersecurity'));
     assert.ok(home.seo.description.includes(l==='es'?'ciberseguridad':'cybersecurity'));
     for(const group of ['security','audit','seo']){
-      assert.ok(html.includes('href="/precios/#'+group+'"'));
+      assert.ok(html.includes('href="/servicios/'+({security:'ciberseguridad',audit:'auditoria-digital',seo:'seo-local'}[group])+'/"'));
       assert.ok(pricing.includes('id="'+group+'"'));
     }
   }
+});
+
+test('footer removal is a one-time MXN 500 option with no recurring fee',()=>{
+  assert.deepEqual(quoteTotals('none',['remove-credit']),{once:500,month:0,year:0});
+  assert.deepEqual(quoteTotals('essential',['remove-credit']),{once:3790,month:0,year:0});
 });

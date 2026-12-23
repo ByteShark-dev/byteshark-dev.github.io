@@ -2,31 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://byteshark.app/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://byteshark.app/casos-reales/</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://byteshark.app/aphidex/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://byteshark.app/minty-goals/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://byteshark.app/trust/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://byteshark.app/precios/</loc>
@@ -34,6 +18,30 @@
   </url>
   <url>
     <loc>https://byteshark.app/referidos/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/servicios/diseno-web/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/servicios/desarrollo-de-software/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/servicios/ciberseguridad/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/servicios/seo-local/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/servicios/auditoria-digital/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://byteshark.app/nosotros/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

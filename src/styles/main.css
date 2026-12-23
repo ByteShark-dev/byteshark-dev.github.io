@@ -687,7 +687,7 @@ html,body { background:var(--matter-bg); color:var(--matter-ink); font-family:Ge
 .digital-copy { padding:clamp(35px,6vw,84px) clamp(16px,5vw,72px) clamp(35px,6vw,84px) 0; min-width:0; }
 .digital-kicker { display:flex; align-items:center; gap:9px; font-size:.68rem; font-weight:500; letter-spacing:.08em; color:var(--matter-accent); }
 .digital-kicker span,.matter-top i { display:inline-block; width:7px; height:7px; border-radius:50%; background:#7fdbff; }
-#home .digital-copy h1 { font-family:Geist,Inter,system-ui,sans-serif; font-size:clamp(3.3rem,6.3vw,6.2rem); font-weight:600; letter-spacing:-.075em; line-height:.99; margin:26px 0; }
+#home .digital-copy h1 { font-family:Geist,Inter,system-ui,sans-serif; font-size:clamp(2.65rem,4.6vw,4.7rem); font-weight:600; letter-spacing:-.075em; line-height:.99; margin:26px 0; }
 .digital-lead { color:var(--matter-muted); font-size:clamp(1rem,1.6vw,1.23rem); line-height:1.65; max-width:30rem; }
 .digital-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
 .digital-footnote { margin-top:35px; font-size:.63rem; color:#8995a5; letter-spacing:.08em; }
@@ -726,14 +726,15 @@ html,body { background:var(--matter-bg); color:var(--matter-ink); font-family:Ge
 @media(max-width:767px){
   .digital-hero { padding-top:88px; }
   #home .digital-hero-grid { grid-template-columns:1fr; }
-  .matter { grid-row:1; }
+  /* La propuesta comercial precede la animación en móvil. */
+  .matter { grid-row:auto; }
   .matter-stage { aspect-ratio:1.62; }
   .matter-top { padding:9px 10px; font-size:.56rem; }
   .matter-caption { padding:10px 12px; }
   .matter-hint { padding:7px 10px; font-size:.55rem; }
   .digital-copy { text-align:center; padding:32px 0 16px; }
   .digital-kicker,.digital-actions { justify-content:center; }
-  #home .digital-copy h1 { font-size:clamp(2.9rem,11vw,4.3rem); margin:18px 0; }
+  #home .digital-copy h1 { font-size:clamp(2.35rem,8.5vw,3.5rem); margin:18px 0; }
   .digital-lead { margin-inline:auto; }
   .digital-footnote { margin-top:22px; }
   #home .digital-impact { margin-top:18px; }

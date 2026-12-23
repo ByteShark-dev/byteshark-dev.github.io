@@ -32,3 +32,9 @@ Typical deployment flow:
 ## Aphidex Extraction
 
 The standalone Aphidex landing is prepared in `aphidex-landing/` as a self-contained Vite project ready to move into its own repository and publish at `https://byteshark.app/aphidex/`.
+
+## Mantenimiento de identidad digital
+
+Las páginas informativas de servicios se generan con `node scripts/generate-service-pages.mjs`, a partir del catálogo vigente; los HTML producidos en `public/servicios/` y `public/nosotros/` se versionan. Regenerar el tarifario con `python scripts/generate-catalog-pdf.py` tras actualizar los conceptos. Mantener el sitemap limitado a URLs canónicas del dominio principal; Aphidex y Minty Goals disponen de subdominios oficiales.
+
+Crédito de desarrollo en sitios nuevos de clientes: «Desarrollado por ByteShark.app · Software built for the next era». Logo local de 1em, enlace con `rel="nofollow"`; retiro opcional por $500 MXN, impuestos incluidos, pago único por sitio. Acordar antes de contratar y respetar los acuerdos previos.

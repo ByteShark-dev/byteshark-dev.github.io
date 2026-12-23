@@ -22,6 +22,7 @@ export const catalog = {
   ],
   groups: [
     {id:'web',es:'Funciones web',en:'Website features',items:[
+      ['remove-credit','Retiro de crédito ByteShark','Remove ByteShark credit',500,'1–2','Pago único por sitio; elimina la leyenda, logo y enlace del pie de página.','One-time per website; removes the footer credit, logo and link.'],
       ['section','Sección adicional','Additional section',500,'1–2','Diseño y contenido de una sección.','Design and content for one section.'],
       ['page','Página adicional','Additional page',990,'1–3','Una página informativa.','One informational page.'],
       ['gallery','Galería','Gallery',450,'1–2','Integración de imágenes entregadas.','Integration of supplied images.'],

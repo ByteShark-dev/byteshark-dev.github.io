@@ -153,6 +153,8 @@ export function renderFooter(content, currentPage) {
           <a class="text-on-surface/58 transition hover:text-primary-container" href="/precios/">${content.locale==='es'?'Precios':'Pricing'}</a>
           <a class="text-on-surface/58 transition hover:text-primary-container" href="/referidos/">${content.locale==='es'?'Referidos':'Referrals'}</a>
           <a class="text-on-surface/58 transition hover:text-primary-container" href="/trust/">Trust Center</a>
+          <a class="text-on-surface/58 transition hover:text-primary-container" href="/nosotros/">${content.locale==="es"?"Nosotros":"About us"}</a>
+          <a class="text-on-surface/58 transition hover:text-primary-container" href="${content.links.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a class="text-on-surface/58 transition hover:text-primary-container" href="${content.links.github}" target="_blank" rel="noreferrer">
             ${content.footer.links.github}
           </a>
