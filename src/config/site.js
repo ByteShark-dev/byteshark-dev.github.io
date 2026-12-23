@@ -1030,6 +1030,7 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
       position: index + 1,
       name: product.name,
       url: new URL(product.ctaLinks[0].href, seo.siteUrl).toString(),
+      item: { '@id': `${new URL(product.ctaLinks[0].href, seo.siteUrl).toString()}#application` },
     })),
   } : null;
 
@@ -1047,7 +1048,8 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
         url: seo.siteUrl,
         logo: new URL(brand.logoIcon, seo.siteUrl).toString(),
         slogan: brand.slogan,
-        sameAs: siteConfig.socialLinks,
+        // Solo perfiles de la marca; el LinkedIn personal se mantiene en la navegación.
+        sameAs: siteConfig.socialLinks.filter(url => !url.includes('linkedin.com/in/')),
       },
       {
         '@type': 'WebSite',
