@@ -185,9 +185,9 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Desarrollo web, apps y sistemas a medida',
+        title: 'ByteShark | Desarrollo web, apps, ciberseguridad y SEO',
         description:
-          'Estudio independiente de desarrollo web y software a medida. Conoce nuestras apps para Android e iOS: Aphidex y Minty Goals.',
+          'Estudio de soluciones digitales: desarrollo web, apps, sistemas, ciberseguridad, auditorías de huella digital y SEO local.',
       },
       hero: {
         eyebrow: 'ESTUDIO DIGITAL PARA NEGOCIOS EN CRECIMIENTO',
@@ -261,30 +261,32 @@ const localizedContent = {
       services: {
         title: 'Servicios',
         intro:
-          'Cada servicio parte del mismo principio: resolver un problema comercial con una experiencia clara y una base tecnica mantenible.',
+          'Desarrollo de software, seguridad y presencia digital. Elige lo que tu negocio necesita para operar mejor, reducir riesgos y llegar a más clientes.',
         chipLabel: 'Servicio',
         items: [
           {
             icon: 'rocket_launch',
-            title: 'Web Express',
+            title: 'Web Esencial',
             description: 'Landing page rapida para negocios, servicios o campanas que necesitan salir ya.',
             benefits: [
               'Mensaje comercial claro',
               'CTA a WhatsApp o formulario',
               'Entrega enfocada en velocidad',
             ],
-            cta: 'Cotizar Web Express',
+            cta: 'Ver plan web',
+            href: '/precios/#planes',
           },
           {
             icon: 'language',
-            title: 'Web Pro',
+            title: 'Web Negocio y Profesional',
             description: 'Sitio completo con secciones, SEO base, formulario, integracion con WhatsApp y estructura escalable.',
             benefits: [
               'Arquitectura de contenido solida',
               'SEO tecnico basico',
               'Mejor soporte para ventas y confianza',
             ],
-            cta: 'Cotizar Web Pro',
+            cta: 'Comparar paquetes',
+            href: '/precios/#planes',
           },
           {
             icon: 'developer_board',
@@ -307,6 +309,42 @@ const localizedContent = {
               'Publicacion y mantenimiento',
             ],
             cta: 'Cotizar app',
+          },
+          {
+            icon: 'security',
+            title: 'Ciberseguridad',
+            description: 'Revisamos sitios web, aplicaciones y exposición digital dentro de un alcance autorizado para identificar riesgos y priorizar mejoras.',
+            benefits: [
+              'Revisión de configuraciones y exposición',
+              'Auditoría web o de aplicaciones',
+              'Informe de hallazgos y recomendaciones',
+            ],
+            cta: 'Consultar ciberseguridad',
+            href: '/precios/#security',
+          },
+          {
+            icon: 'fact_check',
+            title: 'Auditoría de huella digital',
+            description: 'Analizamos cómo encuentran, perciben y contactan a tu negocio para descubrir oportunidades de mejorar su presencia digital.',
+            benefits: [
+              'Revisión de web, redes y perfil de Google',
+              'Evaluación de contacto y experiencia',
+              'Diagnóstico y plan de mejora',
+            ],
+            cta: 'Consultar auditorías',
+            href: '/precios/#audit',
+          },
+          {
+            icon: 'travel_explore',
+            title: 'SEO y posicionamiento local',
+            description: 'Mejoramos la estructura e indexación de tu sitio y la información de tu negocio en Google, sin prometer posiciones garantizadas.',
+            benefits: [
+              'SEO técnico e indexación',
+              'Google Maps y Perfil de Empresa',
+              'Estrategia de visibilidad local',
+            ],
+            cta: 'Consultar SEO',
+            href: '/precios/#seo',
           },
         ],
       },
@@ -351,7 +389,7 @@ const localizedContent = {
       contact: {
         title: 'Tu negocio necesita una presencia que venda y una operacion que escale.',
         intro:
-          'ByteShark trabaja en sitios web, apps y sistemas con criterio de producto, ejecucion limpia y foco en resultados reales.',
+          'ByteShark desarrolla sitios web, apps y sistemas, y ofrece auditorías de seguridad y presencia digital para que tomes mejores decisiones.',
         checklistTitle: 'Ideal para negocios que necesitan:',
         checklist: [
           'Lanzar rapido sin verse improvisados',
@@ -561,9 +599,9 @@ const localizedContent = {
     },
     home: {
       seo: {
-        title: 'ByteShark | Web Development, Apps & Custom Software',
+        title: 'ByteShark | Web Development, Apps, Cybersecurity & SEO',
         description:
-          'Independent web development and custom software studio. Explore our Android and iOS apps, Aphidex and Minty Goals.',
+          'Digital solutions studio: websites, apps, custom systems, cybersecurity, digital footprint audits and local SEO.',
       },
       hero: {
         eyebrow: 'DIGITAL STUDIO FOR GROWING BUSINESSES',
@@ -637,30 +675,32 @@ const localizedContent = {
       services: {
         title: 'Services',
         intro:
-          'Every service starts from the same principle: solve a business problem with a clear experience and a maintainable technical foundation.',
+          'Software development, cybersecurity and digital presence. Choose what your business needs to operate better, reduce risks and reach more customers.',
         chipLabel: 'Service',
         items: [
           {
             icon: 'rocket_launch',
-            title: 'Web Express',
+            title: 'Essential website',
             description: 'A fast landing page for businesses, services or campaigns that need to launch now.',
             benefits: [
               'Clear commercial message',
               'WhatsApp or form CTA',
               'Delivery optimized for speed',
             ],
-            cta: 'Quote Web Express',
+            cta: 'View website plan',
+            href: '/precios/#planes',
           },
           {
             icon: 'language',
-            title: 'Web Pro',
+            title: 'Business & professional websites',
             description: 'A complete website with sections, basic SEO, forms, WhatsApp integration and scalable structure.',
             benefits: [
               'Solid content architecture',
               'Basic technical SEO',
               'Better support for sales and trust',
             ],
-            cta: 'Quote Web Pro',
+            cta: 'Compare website plans',
+            href: '/precios/#planes',
           },
           {
             icon: 'developer_board',
@@ -683,6 +723,42 @@ const localizedContent = {
               'Publishing and maintenance',
             ],
             cta: 'Quote an app',
+          },
+          {
+            icon: 'security',
+            title: 'Cybersecurity',
+            description: 'We review websites, applications and digital exposure within an authorized scope to identify risks and prioritize improvements.',
+            benefits: [
+              'Configuration and exposure review',
+              'Website or application security audit',
+              'Findings report and recommendations',
+            ],
+            cta: 'Explore cybersecurity',
+            href: '/precios/#security',
+          },
+          {
+            icon: 'fact_check',
+            title: 'Digital footprint audit',
+            description: 'We assess how customers find, perceive and contact your business to uncover opportunities for improving its digital presence.',
+            benefits: [
+              'Website, social profiles and Google profile review',
+              'Contact and customer experience assessment',
+              'Assessment and improvement plan',
+            ],
+            cta: 'Explore digital audits',
+            href: '/precios/#audit',
+          },
+          {
+            icon: 'travel_explore',
+            title: 'SEO & local visibility',
+            description: 'We improve your website structure, indexing and business information on Google, without guaranteeing search rankings.',
+            benefits: [
+              'Technical SEO and indexing',
+              'Google Maps and Business Profile',
+              'Local visibility strategy',
+            ],
+            cta: 'Explore SEO',
+            href: '/precios/#seo',
           },
         ],
       },
@@ -727,7 +803,7 @@ const localizedContent = {
       contact: {
         title: 'Your business needs a presence that sells and an operation that scales.',
         intro:
-          'ByteShark works on websites, apps and systems with product thinking, clean execution and focus on real outcomes.',
+          'ByteShark builds websites, apps and systems, and provides security and digital presence audits to help you make better decisions.',
         checklistTitle: 'Ideal for businesses that need to:',
         checklist: [
           'Launch fast without looking improvised',
@@ -779,13 +855,13 @@ const portfolioRefresh = {
   es: {
     minty: { slug:'minty-goals', name:'Minty Goals', category:'Finanzas personales', description:'Registra gastos, controla presupuestos y sigue tus metas de ahorro. Usa las funciones básicas sin conexión y sin vincular cuentas bancarias.', tags:['Android / iOS','Español / Inglés'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Conocer Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Sistema de gestión de eventos', description:'Plataforma para inscripciones, control de ventas, boletos QR por correo, entrega de kits, roles y administración de contenidos. En preparación para la carrera; cobros aún no habilitados.', tags:['Inscripciones','Boletos QR','Gestión de ventas','En preparación'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
-    title:'Diseñamos software que resuelve problemas reales.', description:'Sitios web, aplicaciones móviles y sistemas de gestión. Desde la primera idea hasta una experiencia lista para tus usuarios.',
+    title:'Soluciones digitales para crecer con confianza.', description:'Desarrollamos sitios web, aplicaciones y sistemas. También ayudamos a proteger tu negocio, auditar su presencia digital y mejorar su visibilidad en Google.',
     highlights:[{label:'Productos propios',value:'Aphidex y Minty Goals'},{label:'Sistemas',value:'OAK Road Digital · en preparación'}],
   },
   en: {
     minty: { slug:'minty-goals', name:'Minty Goals', category:'Personal finance', description:'Track expenses, manage budgets and follow your savings goals. Use the core features offline without linking bank accounts.', tags:['Android / iOS','English / Spanish'], image:'/minty-goals/assets/images/minty-goals-logo.webp', imageAlt:'Minty Goals', ctaLinks:[{label:'Explore Minty Goals',href:'/minty-goals/'},{label:'Google Play',href:mintyPlayUrl,external:true},{label:'App Store',href:mintyIosUrl,external:true}] },
     oak: { slug:'oak-road-digital', name:'OAK Road Digital', category:'Event management system', description:'Registration, sales tracking, QR tickets by email, kit collection, roles and content management. Preparing for the race; payments are not enabled yet.', tags:['Registration','QR tickets','Sales tracking','In preparation'], accent:{from:'#7FDBFF',to:'#1E5AA8',halo:'rgba(127,219,255,.15)'}, ctaLinks:[] },
-    title:'We design software that solves real problems.', description:'Websites, mobile apps and management systems. From the first idea to a user-ready experience.',
+    title:'Digital solutions to grow with confidence.', description:'We build websites, apps and systems. We also help protect your business, audit its digital presence and improve its visibility on Google.',
     highlights:[{label:'Our products',value:'Aphidex and Minty Goals'},{label:'Systems',value:'OAK Road Digital · in preparation'}],
   },
 };

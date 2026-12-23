@@ -47,7 +47,7 @@ function renderPlan(content, plan) {
   </article>`;
 }
 function renderCatalog(content) {
-  return catalog.groups.map(group=>`<details class="commercial-panel commercial-catalog" open>
+  return catalog.groups.map(group=>`<details id="${group.id}" class="commercial-panel commercial-catalog scroll-mt-28" open>
     <summary><h3>${groupName(content,group)}</h3><span>${group.items.length} ${t(content,'servicios','services')}</span></summary>
     <div class="commercial-table-wrap"><table class="commercial-table">
       <thead><tr><th scope="col">${t(content,'Servicio e incluye','Service and scope')}</th><th scope="col">${t(content,'Precio desde','Price from')}</th><th scope="col">${t(content,'Entrega','Delivery')}</th><th scope="col">${t(content,'Añadir','Add')}</th></tr></thead>

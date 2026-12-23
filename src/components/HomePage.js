@@ -9,14 +9,14 @@ function renderHero(content) {
     <section id="home" class="digital-hero">
       <div class="section-shell digital-hero-grid">
         <div class="digital-copy">
-          <p class="digital-kicker"><span></span>${es?'ESTUDIO DE SOFTWARE INDEPENDIENTE':'INDEPENDENT SOFTWARE STUDIO'}</p>
+          <p class="digital-kicker"><span></span>${es?'ESTUDIO DE SOLUCIONES DIGITALES':'DIGITAL SOLUTIONS STUDIO'}</p>
           <h1>${es?'Construimos<br>lo que sigue.':'We build<br>what’s next.'}</h1>
           <p class="digital-lead">${hero.description}</p>
           <div class="digital-actions">
-            <a class="cta-primary" href="#products">${es?'Ver aplicaciones':'Explore apps'} <span aria-hidden="true">↗</span></a>
+            <a class="cta-primary" href="#services">${es?'Explorar servicios':'Explore services'} <span aria-hidden="true">↗</span></a>
             <a class="cta-secondary" href="#contact">${es?'Hablemos':'Let’s talk'}</a>
           </div>
-          <p class="digital-footnote">${es?'DISEÑO / INGENIERÍA / PRODUCTO':'DESIGN / ENGINEERING / PRODUCT'}</p>
+          <p class="digital-footnote">${es?'DESARROLLO / SEGURIDAD / PRESENCIA DIGITAL':'DEVELOPMENT / SECURITY / DIGITAL PRESENCE'}</p>
         </div>
         ${renderDigitalMatter(content)}
       </div>
@@ -66,8 +66,8 @@ function renderServices(content) {
 
   const cards = services.items
     .map(
-      (item) => `
-        <article class="glass-panel rounded-[24px] border border-outline-variant/28 p-6">
+      (item, index) => `
+        <article class="glass-panel flex flex-col rounded-[24px] border border-outline-variant/28 p-6 ${index < 4 ? 'xl:col-span-3' : 'xl:col-span-4'}">
           <div class="flex items-start justify-between gap-4">
             <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-container/16 text-primary-container">
               <span class="material-symbols-outlined" aria-hidden="true">${item.icon}</span>
@@ -89,10 +89,9 @@ function renderServices(content) {
               .join('')}
           </ul>
           <a
-            class="mt-7 inline-flex items-center gap-2 font-label text-sm font-bold uppercase tracking-[0.18em] text-primary-container transition hover:text-white"
-            href="${links.whatsappQuote}"
-            target="_blank"
-            rel="noreferrer"
+            class="mt-auto pt-7 inline-flex items-center gap-2 font-label text-sm font-bold uppercase tracking-[0.18em] text-primary-container transition hover:text-white"
+            href="${item.href ?? links.whatsappQuote}"
+            ${item.href ? '' : 'target="_blank" rel="noreferrer"'}
           >
             ${item.cta}
             <span class="material-symbols-outlined text-base" aria-hidden="true">north_east</span>
@@ -110,7 +109,7 @@ function renderServices(content) {
           <h2 class="section-title">${services.title}</h2>
           <p class="section-copy">${services.intro}</p>
         </div>
-        <div class="grid gap-6 xl:grid-cols-4 md:grid-cols-2">
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-12">
           ${cards}
         </div>
       </div>

@@ -31,3 +31,19 @@ test('localized pages render canonical metadata and links',()=>{
     }
   }
 });
+
+test('home showcases all seven services and links to matching catalog groups',()=>{
+  for(const l of ['es','en']){
+    const home=getPageContent('home',l);
+    const html=renderHomePage(home);
+    const pricing=renderPricingPage(getPageContent('pricing',l));
+    assert.equal(home.page.services.items.length,7);
+    assert.ok(html.includes('href="#services"'));
+    assert.ok(html.includes(l==='es'?'Ciberseguridad':'Cybersecurity'));
+    assert.ok(home.seo.description.includes(l==='es'?'ciberseguridad':'cybersecurity'));
+    for(const group of ['security','audit','seo']){
+      assert.ok(html.includes('href="/precios/#'+group+'"'));
+      assert.ok(pricing.includes('id="'+group+'"'));
+    }
+  }
+});
