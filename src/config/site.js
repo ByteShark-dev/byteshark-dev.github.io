@@ -937,20 +937,20 @@ export const siteConfig = {
   },
   seo: {
     siteUrl: 'https://byteshark.app/',
-    defaultOgImagePath: '/assets/social/og-image.png',
+    defaultOgImagePath: '/assets/images/byteshark_graphic_logo.png',
     pages: {
       home: {
         path: '/',
-        ogImagePath: '/assets/social/og-image.png',
-        twitterCard: 'summary_large_image',
+        ogImagePath: '/assets/images/byteshark_graphic_logo.png',
+        twitterCard: 'summary',
         ogType: 'website',
       },
-      pricing: {path:'/precios/',ogImagePath:'/assets/social/og-image.png',twitterCard:'summary_large_image',ogType:'website'},
-      referrals: {path:'/referidos/',ogImagePath:'/assets/social/og-image.png',twitterCard:'summary_large_image',ogType:'website'},
+      pricing: {path:'/precios/',ogImagePath:'/assets/images/byteshark_graphic_logo.png',twitterCard:'summary',ogType:'website'},
+      referrals: {path:'/referidos/',ogImagePath:'/assets/images/byteshark_graphic_logo.png',twitterCard:'summary',ogType:'website'},
       cases: {
         path: '/casos-reales/',
-        ogImagePath: '/assets/social/og-image.png',
-        twitterCard: 'summary_large_image',
+        ogImagePath: '/assets/images/byteshark_graphic_logo.png',
+        twitterCard: 'summary',
         ogType: 'website',
       },
     },
