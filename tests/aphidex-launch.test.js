@@ -19,6 +19,6 @@ test('ByteShark home describes Aphidex for both games', () => {
 
 test('Pages pins the reviewed standalone source', async () => {
   const workflow = await readFile('.github/workflows/deploy.yml', 'utf8');
-  assert.match(workflow, /repository: ByteShark-dev\/aphidex-web\s+ref: be868105f272275449693848c73d32df822bd16a/);
+  assert.match(workflow, /repository: ByteShark-dev\/aphidex-web\s+ref: 58d47f8b174888eb688f70d5fe926a858a0f0b17/);
   assert.match(workflow, /cp -a aphidex-source\/dist\/\. dist\/aphidex\//);
 });
