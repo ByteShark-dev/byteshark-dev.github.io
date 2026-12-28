@@ -160,8 +160,8 @@ const localizedContent = {
           slug: 'aphidex',
           name: 'Aphidex',
           category: 'Guía no oficial de videojuegos',
-          description: 'Consulta criaturas y debilidades de Grounded y Grounded 2. En Grounded 2, explora el mapa interactivo y compara equipo.',
-          tags: ['Android / iOS', 'Español / Inglés / Ruso'],
+          description: 'Explora mapas de Grounded y Grounded 2, consulta criaturas, botín, equipo y defensas, y compara armas con el recomendador.',
+          tags: ['Android / iOS', 'ES / EN / RU / pt-BR'],
           image: '/assets/images/Aphidex_logo.webp',
           imageAlt: 'Logo de Aphidex.',
           ctaLinks: [
@@ -576,8 +576,8 @@ const localizedContent = {
           slug: 'aphidex',
           name: 'Aphidex',
           category: 'Unofficial gaming companion',
-          description: 'Look up creatures and weaknesses in Grounded and Grounded 2. Explore the interactive map and compare gear for Grounded 2.',
-          tags: ['Android / iOS', 'English / Spanish / Russian'],
+          description: 'Explore Grounded and Grounded 2 maps, creatures, loot, gear and defenses, and compare weapons with the recommender.',
+          tags: ['Android / iOS', 'ES / EN / RU / pt-BR'],
           image: '/assets/images/Aphidex_logo.webp',
           imageAlt: 'Aphidex logo.',
           ctaLinks: [
@@ -1074,6 +1074,21 @@ export function getPageStructuredData(pageKey, locale = defaultLocale) {
           url: seo.siteUrl,
         },
       },
+      ...(pageKey === 'home' ? [{
+        '@type': 'SoftwareApplication',
+        '@id': aphidexCanonicalUrl + '#application',
+        name: 'Aphidex',
+        url: aphidexCanonicalUrl,
+        applicationCategory: 'GameApplication',
+        operatingSystem: 'Android, iOS',
+        inLanguage: ['es', 'en', 'ru', 'pt-BR'],
+        description: content.collections.ownSoftware.find(item => item.slug === 'aphidex').description,
+        featureList: activeLocale === 'es'
+          ? ['Mapas de Grounded y Grounded 2', 'Botín y equipo', 'Recomendaciones de armas', 'Defensas']
+          : ['Grounded and Grounded 2 maps', 'Loot and gear', 'Weapon recommendations', 'Defenses'],
+        sameAs: [aphidexPlayUrl, aphidexIosUrl],
+        author: { '@id': seo.siteUrl + '#organization' },
+      }] : []),
     ],
   };
 }
