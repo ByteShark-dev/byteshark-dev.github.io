@@ -30,7 +30,7 @@ const localizedContent = {
       { label: 'Contacto', section: 'contact' },
     ],
     footer: {
-      tagline: 'Software para la siguiente era',
+      tagline: 'Software creado para la próxima era',
       links: {
         github: 'GitHub',
         linkedin: 'LinkedIn',

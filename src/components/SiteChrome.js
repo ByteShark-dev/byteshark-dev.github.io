@@ -72,15 +72,10 @@ export function renderNavbar(content, currentPage) {
           href="${homeHref}"
           aria-label="${content.ui.homeAria}"
         >
-          <img
-            src="${content.brand.logoIcon}"
-            alt="${content.brand.name}"
-            class="h-10 w-10 rounded-full object-contain"
-            width="40"
-            height="40"
-            decoding="async"
-          />
-          <span class="truncate">${content.brand.name}</span>
+          <picture class="corporate-logo corporate-logo--nav">
+            <source media="(min-width: 1280px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
+            <img src="/assets/images/brand/byteshark-v2-white.svg" alt="ByteShark" decoding="async"/>
+          </picture>
         </a>
         <div class="desktop-nav">
           ${renderNavigationLinks(content.navigation, currentPage)}
@@ -132,17 +127,12 @@ export function renderFooter(content, currentPage) {
 
   return `
     <footer class="border-t border-outline-variant/20 bg-surface-container-lowest/80 pb-28 pt-12 sm:py-12">
-      <div class="section-shell flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+      <div class="section-shell flex flex-col gap-8 md:flex-row md:flex-wrap md:items-center md:justify-between">
         <a class="flex items-center gap-3 font-headline text-lg font-bold text-on-surface" href="${homeHref}" aria-label="${content.ui.homeAria}">
-          <img
-            src="${content.brand.logoIcon}"
-            alt="${content.brand.name}"
-            class="h-9 w-9 rounded-full object-contain"
-            width="36"
-            height="36"
-            decoding="async"
-          />
-          <span>${content.brand.name}</span>
+          <picture class="corporate-logo corporate-logo--footer">
+            <source media="(min-width: 420px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
+            <img src="/assets/images/brand/byteshark-v2-white.svg" alt="ByteShark" decoding="async" loading="lazy"/>
+          </picture>
         </a>
         <p class="max-w-md text-sm uppercase tracking-[0.18em] text-on-surface/55 text-wrap-anywhere">
           ${content.footer.copyright} ${content.footer.tagline}
