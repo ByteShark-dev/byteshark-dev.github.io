@@ -73,7 +73,7 @@ export function renderNavbar(content, currentPage) {
           aria-label="${content.ui.homeAria}"
         >
           <picture class="corporate-logo corporate-logo--nav">
-            <source media="(min-width: 1280px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
+            <source media="(min-width: 360px) and (max-width: 1050px), (min-width: 1280px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
             <img src="/assets/images/brand/byteshark-v2-white.svg" alt="ByteShark" decoding="async"/>
           </picture>
         </a>
@@ -81,7 +81,7 @@ export function renderNavbar(content, currentPage) {
           ${renderNavigationLinks(content.navigation, currentPage)}
         </div>
         <div class="flex items-center gap-3">
-          <a class="cta-primary px-4 py-2.5 text-[11px] sm:px-5 sm:text-xs" href="${quoteHref}">
+          <a class="corporate-header-contact cta-primary px-4 py-2.5 text-[11px] sm:px-5 sm:text-xs" href="${quoteHref}">
             ${content.ui.mobileHeaderCta}
           </a>
           <button
@@ -130,7 +130,7 @@ export function renderFooter(content, currentPage) {
       <div class="section-shell flex flex-col gap-8 md:flex-row md:flex-wrap md:items-center md:justify-between">
         <a class="flex items-center gap-3 font-headline text-lg font-bold text-on-surface" href="${homeHref}" aria-label="${content.ui.homeAria}">
           <picture class="corporate-logo corporate-logo--footer">
-            <source media="(min-width: 420px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
+            <source media="(min-width: 320px)" srcset="/assets/images/brand/byteshark-v3-${content.locale}-white.svg"/>
             <img src="/assets/images/brand/byteshark-v2-white.svg" alt="ByteShark" decoding="async" loading="lazy"/>
           </picture>
         </a>

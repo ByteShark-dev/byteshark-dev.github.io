@@ -950,3 +950,14 @@ html,body { background:var(--matter-bg); color:var(--matter-ink); font-family:Ge
 /* ByteShark identity: approved horizontal logo, compact version when space is limited. */
 .corporate-logo{display:block;max-width:100%;flex-shrink:1}.corporate-logo img{display:block;width:100%;height:auto}.corporate-logo--nav{width:clamp(105px,38vw,156px)}.corporate-logo--footer{width:272px;max-width:100%}@media(min-width:1280px){.corporate-logo--nav{width:251px}}
 @media(min-width:1280px){.digital-hero{padding-top:120px}}
+
+/* Prefer the complete logo wherever the header has enough space to display the slogan. */
+.corporate-logo--footer{width:340px;max-width:100%}
+@media(min-width:360px) and (max-width:1050px){
+  .corporate-logo--nav{width:min(300px,calc(100vw - 104px))}
+  .digital-hero,.commercial-main,.cases-hero{padding-top:120px}
+}
+@media(min-width:360px) and (max-width:599px){
+  /* The same Contact action remains in the navigation panel and hero; reserve the header for the full logo and menu. */
+  .site-navbar .corporate-header-contact{display:none}
+}
